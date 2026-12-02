@@ -129,10 +129,10 @@ env.close()
 
 ## Output:
 <img width="1025" height="386" alt="image" src="https://github.com/user-attachments/assets/80b72f6f-b0ca-43d9-9b42-dadfaa0113fd" />
+
 ## Result:
 ```
 To implement the **Value Iteration** algorithm for solving a finite Markov Decision Process using the Gymnasium `FrozenLake-v1` environment, and to compute the optimal state-value function and optimal policy using the Bellman optimality equation.
-
 ```
 
 ## Inference:
